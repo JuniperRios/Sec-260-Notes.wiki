@@ -1,3 +1,4 @@
 # 8/27/25
 ## Internet and the Web
 DARPA laid down the ARPANet was laid to have quick communications during the Cold War. CERN then created the WWW. Internet is the hardware Web is the software. 
+<img width="1280" height="806" alt="diagram-Arpanet-September-1974" src="https://github.com/user-attachments/assets/f25653b2-cac0-41d3-afd3-8436a713d3ea" />
