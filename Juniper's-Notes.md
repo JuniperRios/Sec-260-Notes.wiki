@@ -35,3 +35,24 @@ Web resource is the source of web content
 ### Dynamic content resources generate content
 - Based on identity
 - Time of day
+
+## URI
+Uniform Resource Identifier
+URLs and URNs are URI
+Http://www.joes-hardware.com/specials/saw-blade.gif 
+Protocol, sub-domain, domain, sub directory, resource
+http - Use Http protocol
+www.joes-hardware.com - Go to www.hoes-hardware.com
+Grand the resource called specials/saw-blade.gif 
+
+URLs tell exactly where a resource is located and how to access it
+
+## Relative Paths
+- Index.html
+- /graphics/images.png
+- /help/articles/how-do-i-setup-a-webpage.html
+
+## Absolute Paths
+- https://www.mysite.com
+- https://www.mysite.com/graphics/image.com
+- https://www.mysite/help/articles/how-do-i-setup-a-webpage.html
