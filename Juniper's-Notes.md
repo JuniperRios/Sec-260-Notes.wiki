@@ -56,3 +56,13 @@ URLs tell exactly where a resource is located and how to access it
 - https://www.mysite.com
 - https://www.mysite.com/graphics/image.com
 - https://www.mysite/help/articles/how-do-i-setup-a-webpage.html
+
+# 9/7/26
+TCP is so fun it has a six flags:
+- SYN (Synchronize)
+- ACK (Acknowledgment)
+- FIN (Finish)
+- RST (Reset)
+- PSH (Push)
+- URG (Urgent)
+
