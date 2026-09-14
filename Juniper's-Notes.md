@@ -66,3 +66,5 @@ TCP is so fun it has a six flags:
 - PSH (Push)
 - URG (Urgent)
 
+# 9/14/26
+CA - entity that stores, signs, and issues digital certificates.
