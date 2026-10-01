@@ -1,3 +1,7 @@
+
+[OpenSSL Certificate Authority Lab — Rocky 9.6 Runbook.md](https://github.com/user-attachments/files/32928382/OpenSSL.Certificate.Authority.Lab.Rocky.9.6.Runbook.md)
+
+
 OpenSSL Certificate Authority Lab — Rocky 9.6 Runbook
 Oct 1, 2026 · @Juniper
 Overview
