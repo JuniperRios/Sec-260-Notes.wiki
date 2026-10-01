@@ -20,9 +20,12 @@ echo "192.168.1.10  web1" | sudo tee -a /etc/hosts
 echo "192.168.1.20  ca1"  | sudo tee -a /etc/hosts
 ```
 If the exam hands you genuinely clean VMs with nothing configured, practice that too — do at least two runs where you start from snapshot and set up networking and SSH yourself before touching OpenSSL.
-Stage 1 — Build the CA (Host 2)
+
+## Stage 1 — Build the CA (Host 2)
+
 Target time: 5 minutes.
 Create the directory structure. Rocky 9 does not ship `/etc/pki/CA`, so you make it.
+
 ```bash
 mkdir -p /etc/pki/CA/{certs,crl,newcerts,private}
 chmod 700 /etc/pki/CA/private
@@ -65,7 +68,7 @@ Checkpoint.
 openssl x509 -in /etc/pki/CA/cacert.pem -noout -subject -issuer -dates
 ```
 Subject and issuer identical means it self-signed correctly. Dates spanning ten years means `-days 3650` took.
-Stage 2 — Key and request (Host 1)
+## Stage 2 — Key and request (Host 1)
 Target time: 3 minutes.
 Generate the server private key.
 ```bash
