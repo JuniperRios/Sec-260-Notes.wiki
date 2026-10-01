@@ -95,7 +95,7 @@ openssl req -in /etc/pki/tls/certs/websrv.csr -noout -subject
 ```
 Read the subject line out loud against what you typed on the CA. If `C`, `ST` or `O` differ by so much as a letter, fix it now — regenerate just the CSR, the key is fine.
 What you just made. The CSR holds the server's public key, the subject fields, and a signature proving you hold the matching private key. None of it is secret. The private key does not move, now or ever.
-Stage 3 — Transfer, sign, return
+## Stage 3 — Transfer, sign, return
 Target time: 4 minutes.
 Send the request to the CA. Run on Host 1.
 ```bash
@@ -138,7 +138,7 @@ sudo ls -l /root/websrv.crt
 ```
 `/root` is mode 700, so check it with `sudo`. Without it you get permission denied, which reads like the file is missing when it is not.
 This is the save point. If the exam is graded in stages, stop and verify everything here before touching Apache.
-Stage 4 — Apache to HTTPS (Host 1)
+## Stage 4 — Apache to HTTPS (Host 1)
 Target time: 6 minutes. Everything here is Host 1 only. The CA needs nothing installed.
 Put the files where Apache reads them.
 ```bash
