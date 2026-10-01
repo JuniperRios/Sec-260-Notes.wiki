@@ -1,4 +1,4 @@
-Build two clean Rocky VMs into a working private CA and an HTTPS web server, from memory, inside a class period. Assessment Oct 8, 2026. No tables anywhere in this doc — everything is copy-pasteable as plain lines.
+Build two clean Rocky VMs into a working private CA and an HTTPS web server, from memory, inside a class period.
 How to practice in VMware Workstation
 The whole point is repetition, and repetition needs a fast reset. Snapshots give you that.
 Set up once:
