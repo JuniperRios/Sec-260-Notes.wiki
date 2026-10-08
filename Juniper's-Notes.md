@@ -68,3 +68,9 @@ TCP is so fun it has a six flags:
 
 # 9/14/26
 CA - entity that stores, signs, and issues digital certificates.
+
+# 10/8/26
+CIA
+Condifentiality
+Integrity
+Accesibility
