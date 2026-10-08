@@ -71,6 +71,27 @@ CA - entity that stores, signs, and issues digital certificates.
 
 # 10/8/26
 CIA
-Condifentiality
+Confidentiality 
 Integrity
-Accesibility
+Accessibility 
+
+File System Protections
+Set appropriate permissions on web content scripts and configuration files
+prevent file inclusion vulnerabilities
+
+Data store protections
+prevent unauthorized access methods to databases and other backend data stores (eg prevent SQL injection)
+
+Server Side script protections
+prevent script execution when not needed
+
+Updates!
+OS as well as web server and backend applications
+
+security specific technologies 
+Security modules for web server (mod_security for apache)
+Os protection tools (eg SELinux)
+Intrusion Prevention systems
+denial of service protections
+web application firewall
+
